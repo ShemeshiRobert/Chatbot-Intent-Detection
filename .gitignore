@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Saved DistilBERT runs (probabilities, metrics JSON, final model); large and machine-specific, never submitted
+outputs/
